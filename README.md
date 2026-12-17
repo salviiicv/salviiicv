@@ -56,3 +56,28 @@ of IT infrastructure.
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Cron](https://img.shields.io/badge/Cron-475569?style=for-the-badge)
 ![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
+
+---
+
+## Featured Projects
+
+### Linux System Auditor
+
+A Linux system monitoring, security auditing and
+automated reporting tool developed in Bash and Python.
+
+- System, resource and network monitoring.
+- Security auditing and configurable alerts.
+- TXT, JSON and HTML report generation.
+- Automated scheduled audits.
+- 25 automated tests and GitHub Actions CI.
+- Technical documentation and versioned releases.
+
+**Technologies:** Bash, Python, Linux, Git, GitHub Actions.
+
+[View Repository](https://github.com/salviiicv/linux-system-auditor) |
+[Latest Release](https://github.com/salviiicv/linux-system-auditor/releases/latest)
+
+![HTML Report](https://raw.githubusercontent.com/salviiicv/linux-system-auditor/main/docs/screenshots/html-report.png)
+
+*Demonstration report using simulated system data.*
