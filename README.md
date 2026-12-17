@@ -81,3 +81,24 @@ automated reporting tool developed in Bash and Python.
 ![HTML Report](https://raw.githubusercontent.com/salviiicv/linux-system-auditor/main/docs/screenshots/html-report.png)
 
 *Demonstration report using simulated system data.*
+
+---
+
+## GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=salviiicv&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=salviiicv&layout=compact&theme=github_dark&hide_border=true)
+
+---
+
+## Professional Goals
+
+- Strengthen my Linux system administration skills.
+- Develop practical infrastructure projects.
+- Explore cybersecurity and DevOps practices.
+- Build a diverse and well-documented technical portfolio.
+
+<p align="center">
+Always learning. Always building.
+</p>
